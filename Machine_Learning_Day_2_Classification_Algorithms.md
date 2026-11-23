@@ -702,7 +702,7 @@ important.
 
 ------------------------------------------------------------------------
 
-## Q6. Important Ph.D. interview questions and answers
+## Q6.Interview questions and answers
 
 ### 1. What is a classification algorithm?
 
