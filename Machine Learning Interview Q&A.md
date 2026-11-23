@@ -77,22 +77,55 @@ Hierarchical Classification	Predicts categories arranged in levels	Animal → Ma
 
 -Example: Predicting the price of a house.
 
-**Types of Regression:**
--Type	Explanation	Example
-Simple Linear Regression	Uses one input feature	Salary based on experience
-Multiple Linear Regression	Uses multiple input features	House price based on area and rooms
-Polynomial Regression	Learns curved relationships	Predicting plant growth
-Decision Tree Regression	Uses decision rules	Predicting crop yield
-Random Forest Regression	Uses multiple decision trees	Predicting house prices
+### Types of Regression
 
--Other supervised learning tasks
-**Task	Explanation	Example**
-  -Ranking	Arranges items in order	Search results
-  -Forecasting	Predicts future values	Tomorrow's temperature
-  -Sequence Labeling	Gives labels to individual words or elements	Identifying nouns and verbs
-  -Object Detection	Finds objects and their locations	Finding a tumour in an MRI
-  -Semantic Segmentation	Identifies the category of every pixel	Finding tumour boundaries
-  -Multi-task Learning	Learns multiple related tasks together	Tumour classification and segmentation
+1. **Simple Linear Regression**
+   - Explanation: Uses one input feature.
+   - Example: Predicting salary based on experience.
+
+2. **Multiple Linear Regression**
+   - Explanation: Uses multiple input features.
+   - Example: Predicting house price based on area and number of rooms.
+
+3. **Polynomial Regression**
+   - Explanation: Learns curved relationships between variables.
+   - Example: Predicting plant growth.
+
+4. **Decision Tree Regression**
+   - Explanation: Uses decision rules to predict numerical values.
+   - Example: Predicting crop yield.
+
+5. **Random Forest Regression**
+   - Explanation: Uses multiple decision trees to predict numerical values.
+   - Example: Predicting house prices.
+
+---
+
+### Other Supervised Learning Tasks
+
+1. **Ranking**
+   - Explanation: Arranges items in order based on relevance.
+   - Example: Ordering search engine results.
+
+2. **Forecasting**
+   - Explanation: Predicts future values using past data.
+   - Example: Predicting tomorrow's temperature.
+
+3. **Sequence Labeling**
+   - Explanation: Assigns labels to individual words or elements in a sequence.
+   - Example: Identifying nouns and verbs in a sentence.
+
+4. **Object Detection**
+   - Explanation: Finds objects and identifies their locations.
+   - Example: Finding a tumour in an MRI image.
+
+5. **Semantic Segmentation**
+   - Explanation: Identifies the category of every pixel in an image.
+   - Example: Finding tumour boundaries in a medical image.
+
+6. **Multi-task Learning**
+   - Explanation: Trains a model to learn multiple related tasks together.
+   - Example: Tumour classification and segmentation.
 
 **Remember:**
 - Classification → Predicts categories.
