@@ -1,7 +1,5 @@
 # Machine Learning Interview -- Day 2: Classification Algorithms
 
-**Level:** Beginner-friendly, with Ph.D. interview preparation\
-**Language:** Simple English\
 **Topic:** Supervised learning -- classification
 
 ------------------------------------------------------------------------
