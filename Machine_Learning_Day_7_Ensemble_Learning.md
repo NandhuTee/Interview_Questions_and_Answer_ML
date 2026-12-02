@@ -305,3 +305,6 @@ Draw this summary:
 “Ensemble learning combines multiple machine learning models. The individual models are called base learners. Bagging trains models independently using bootstrap samples and combines their predictions. Boosting trains models sequentially, with later models focusing on earlier errors. Voting combines class predictions. Averaging combines numerical predictions. Stacking uses a meta-learner to learn how to combine base-model outputs. Random Forest is a popular bagging-based ensemble. The goal is to improve prediction quality, but we must test the ensemble on unseen data.”
 
 **Study tip:** Practise drawing the bagging, boosting and stacking diagrams. Be ready to explain how they differ in the way models are trained and combined.
+## Day 7 – Ensemble Learning Diagram
+
+![Day 7 Ensemble Learning Infographic](Machine_Learning_Day_7_Ensemble_Learning_images/Day_7_Ensemble_Learning_Infographic.png)
